@@ -6,11 +6,11 @@ Copyright (c) 2026 [COPYRIGHT HOLDER]
 Permission is hereby granted, free of charge, to any person or entity —
 EXCEPT any Excluded Party defined below — obtaining a copy of this
 software, source code, research, prose, documentation, benchmarks,
-datasets, weights, configurations, and associated files (the "Work"),
-to deal in the Work without restriction, including without limitation
-the rights to use, copy, modify, merge, publish, distribute, sublicense,
-and/or sell copies of the Work, and to permit persons to whom the Work
-is furnished to do so, subject to the following conditions:
+datasets, weights, prompts, configurations, and associated files (the
+"Work"), to deal in the Work without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Work, and to permit persons to
+whom the Work is furnished to do so, subject to the following conditions:
 
 1. NOTICE AND FLOW-DOWN.
    The above copyright notice, this permission notice, and Section 2
@@ -30,10 +30,12 @@ is furnished to do so, subject to the following conditions:
    to any Excluded Party.
 
    (a) "Excluded Party" means:
-       (i)   any entity engaged in the development, training, fine-tuning,
-             distillation, evaluation, or commercial deployment of
-             foundation models, large language models, or generative AI
-             systems (including without limitation Anthropic, PBC, OpenAI,
+       (i)   any entity engaged in the development, pre-training,
+             post-training, fine-tuning, distillation, or commercial
+             model-hosting of foundation models, large language models,
+             or generative AI systems, as well as any data broker or
+             dataset aggregator compiling data for AI training
+             (including without limitation Anthropic, PBC, OpenAI,
              Google LLC / DeepMind, Meta Platforms, Inc., Microsoft
              Corporation, Amazon.com, Inc. / AWS, xAI, Mistral AI,
              Cohere Inc., DeepSeek, Moonshot AI, Alibaba Cloud / Qwen,
